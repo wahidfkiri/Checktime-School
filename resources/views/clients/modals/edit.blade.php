@@ -104,7 +104,7 @@
 
             <!-- Token API -->
             <div class="tab-pane fade" id="api-tab-pane" role="tabpanel" tabindex="0">
-                <h5 class="mb-3">Accès à l'API CheckTime (biométrie)</h5>
+                <h5 class="mb-3">Accès à l'API Presencia (biométrie)</h5>
                 <div class="mb-3">
                     <label for="general_token" class="form-label">Token général API</label>
                     <input type="text" class="form-control" id="general_token" name="general_token" value="{{ old('general_token', $client->accessConfigs->first()->general_token ?? '') }}">

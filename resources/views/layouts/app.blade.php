@@ -3,9 +3,11 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CheckTime</title>
+    <title>Presencia</title>
 <meta name="csrf-token" content="{{ csrf_token() }}">
-    <link rel="shortcut icon" href="{{asset('logo.png')}}" type="image/png">
+    <link rel="icon" href="{{ asset('favicon.ico') }}" sizes="any">
+    <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
+    <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}">
     <link rel="stylesheet" href="{{asset('assets/compiled/css/app.css')}}">
     <link rel="stylesheet" href="{{asset('assets/compiled/css/app-dark.css')}}">
 <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.13.4/css/dataTables.bootstrap5.min.css">
@@ -15,7 +17,7 @@
 <style>
 /* Compatibilité : les tokens --ct-* (hérités de l'ancien thème vert) sont
    remappés sur la palette Mazer standard (bleu), pour rester cohérent avec
-   Checktime-Hospital sans casser les écrans qui les utilisent (dashboard). */
+   Presencia-Hospital sans casser les écrans qui les utilisent (dashboard). */
 :root {
     --ct-brand: #435ebe;        --ct-brand-soft: #eef1fb;
     --ct-critical: #dc3545;     --ct-critical-soft: #fdeaec;

@@ -10,7 +10,7 @@
                     <div class="col-12 col-md-6 order-md-1 order-last">
                         <h3>Gestion des écoles</h3>
                         <p class="text-subtitle text-muted">
-                            Provisionnement et gestion des écoles clientes du système CheckTime
+                            Provisionnement et gestion des écoles clientes du système Presencia
                         </p>
                     </div>
                     <div class="col-12 col-md-6 order-md-2 order-first">

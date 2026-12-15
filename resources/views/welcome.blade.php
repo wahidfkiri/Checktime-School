@@ -3,9 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CheckTime École — Pointage & paie des vacations scolaires</title>
-    <meta name="description" content="CheckTime École : plateforme de pointage biométrique des enseignants vacataires — planning des vacations, calcul automatique des heures et de la paie, rapports et supervision multi-écoles.">
-    <link rel="icon" href="{{ asset('logo.png') }}">
+    <title>Presencia École — Pointage & paie des vacations scolaires</title>
+    <meta name="description" content="Presencia École : plateforme de pointage biométrique des enseignants vacataires — planning des vacations, calcul automatique des heures et de la paie, rapports et supervision multi-écoles.">
+    <link rel="icon" href="{{ asset('favicon.ico') }}" sizes="any">
+    <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
+    <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -229,7 +231,7 @@
     <header>
         <div class="wrap nav">
             <a href="/" class="brand-logo">
-                <img src="{{ asset('logo.png') }}" alt="CheckTime École" class="logo-lg">
+                <img src="{{ asset('presencia.png') }}" alt="Presencia École" class="logo-lg">
             </a>
             <nav class="nav-links">
                 <a href="#features">Fonctionnalités</a>
@@ -246,7 +248,7 @@
             <div>
                 <span class="eyebrow"><i class="bi bi-fingerprint"></i> Pointage biométrique · Milieu scolaire</span>
                 <h1>Du <span class="accent">pointage</span> des enseignants<br>à la <span class="accent">paie des vacations</span>.</h1>
-                <p class="lead">CheckTime École automatise la présence des enseignants vacataires : planning des vacations, calcul des heures validées, pénalités, et génération des fiches de paie — en un seul outil.</p>
+                <p class="lead">Presencia École automatise la présence des enseignants vacataires : planning des vacations, calcul des heures validées, pénalités, et génération des fiches de paie — en un seul outil.</p>
                 <div class="hero-cta">
                     <a href="{{ route('login') }}" class="btn btn-primary"><i class="bi bi-box-arrow-in-right"></i> Accéder à l'application</a>
                     <a href="#features" class="btn btn-ghost">Découvrir les fonctionnalités</a>
@@ -352,8 +354,8 @@
         <div class="wrap desk-grid">
             <div class="desk-copy reveal">
                 <span class="eyebrow"><i class="bi bi-windows"></i> Application Windows</span>
-                <h2>CheckTime École, sur votre bureau</h2>
-                <p class="desk-lead">Installez l'application de bureau pour ouvrir CheckTime École dans sa propre fenêtre, sans passer par le navigateur. Un raccourci, un double-clic, et vous êtes connecté.</p>
+                <h2>Presencia École, sur votre bureau</h2>
+                <p class="desk-lead">Installez l'application de bureau pour ouvrir Presencia École dans sa propre fenêtre, sans passer par le navigateur. Un raccourci, un double-clic, et vous êtes connecté.</p>
                 <ul class="desk-list">
                     <li><i class="bi bi-check-circle-fill"></i> Fenêtre native dédiée &amp; démarrage rapide</li>
                     <li><i class="bi bi-check-circle-fill"></i> Session conservée entre les lancements</li>
@@ -361,7 +363,7 @@
                     <li><i class="bi bi-check-circle-fill"></i> Mode hors ligne géré, plein écran</li>
                 </ul>
                 <div class="desk-cta">
-                    <a href="{{ asset('downloads/CheckTime-Ecole-Desktop-Setup-1.0.0.exe') }}" class="btn btn-primary" download>
+                    <a href="{{ asset('downloads/Presencia-Ecole-Desktop-Setup-1.0.0.exe') }}" class="btn btn-primary" download>
                         <i class="bi bi-download"></i> Télécharger pour Windows
                     </a>
                     <span class="desk-meta"><i class="bi bi-hdd"></i> .exe · ~78&nbsp;Mo · Windows 10/11 (64&nbsp;bits)</span>
@@ -372,10 +374,10 @@
                 <div class="win">
                     <div class="win-bar">
                         <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-                        <span class="win-title"><i class="bi bi-mortarboard-fill" style="color:var(--brand)"></i> CheckTime École</span>
+                        <span class="win-title"><i class="bi bi-mortarboard-fill" style="color:var(--brand)"></i> Presencia École</span>
                     </div>
                     <div class="win-body">
-                        <img src="{{ asset('logo.png') }}" alt="CheckTime École" class="win-logo">
+                        <img src="{{ asset('presencia.png') }}" alt="Presencia École" class="win-logo">
                         <h4>Bienvenue</h4>
                         <div class="sub">Connectez-vous à votre espace</div>
                         <div class="win-field"><i class="bi bi-envelope"></i> email@ecole.bj</div>
@@ -392,7 +394,7 @@
         <div class="wrap">
             <div class="cta-band reveal">
                 <h2>Prêt à digitaliser vos vacations ?</h2>
-                <p>Connectez-vous à votre espace CheckTime École et gérez le pointage, les plannings et la paie en toute simplicité.</p>
+                <p>Connectez-vous à votre espace Presencia École et gérez le pointage, les plannings et la paie en toute simplicité.</p>
                 <a href="{{ route('login') }}" class="btn btn-primary" style="font-size:1.02rem;padding:15px 30px"><i class="bi bi-box-arrow-in-right"></i> Se connecter</a>
             </div>
         </div>
@@ -402,10 +404,10 @@
     <footer>
         <div class="wrap foot">
             <div class="brand-logo">
-                <img src="{{ asset('logo.png') }}" alt="CheckTime École" style="height:38px">
-                <span>CheckTime École</span>
+                <img src="{{ asset('presencia.png') }}" alt="Presencia École" style="height:38px">
+                <span>Presencia École</span>
             </div>
-            <small>© {{ date('Y') }} CheckTime École — Pointage biométrique &amp; paie des vacations scolaires.</small>
+            <small>© {{ date('Y') }} Presencia École — Pointage biométrique &amp; paie des vacations scolaires.</small>
         </div>
     </footer>
 
